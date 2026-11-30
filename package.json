@@ -19,10 +19,10 @@
     "qrcode-generator": "^2.0.4"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "@csstools/postcss-cascade-layers": "^6.0.2",
     "@tailwindcss/cli": "^4.3.5",
-    "@types/bun": "^1.4.4",
+    "@types/bun": "^1.4.5",
     "browserslist": "^4.29.6",
     "esbuild": "^0.28.2",
     "lightningcss": "^1.33.0",
